@@ -1,100 +1,98 @@
 /* ================================================
    DESIGN SYSTEM — variables.css
-   Source unique de vérité pour tout le projet
+   KONOPIZZA — Premium Dark Pizzeria
    ================================================ */
 
 :root {
 
   /* ===== COULEURS — Brand ===== */
 
-  --primary:         #AF916B;   /* Doré Principal */
-  --primary-dark:    #8B6A45;
-  --primary-light:   #C9AE8C;
-  --secondary:       #A28E74;   /* Doré Principal (Premium Gold) */
-  --secondary-light: #E6C55A;
-  --accent:          #8B6A45;   /* Doré Foncé */
-  --accent-dim:      rgba(175,145,107,0.12);
-  --white:           #ffffff;
+  --primary:         #F3220E;   /* Rouge Konopizza */
+  --primary-dark:    #CC1A0C;   /* Rouge actif */
+  --primary-light:   #FF3B24;   /* Rouge survol */
+  --secondary:       #6AB14C;   /* Vert Konopizza */
+  --secondary-light: #7EC95A;   /* Vert clair */
+  --accent:          #F3220E;   /* Accent = rouge primaire */
+  --accent-dim:      rgba(243,34,14,0.12);
+  --white:           #FFF5F0;   /* Blanc chaud */
 
-  /* backward-compat aliases */
-  --gold:            var(--accent);
+  /* backward-compat aliases — mises à jour vers le nouveau thème */
+  --gold:            var(--primary);
   --gold2:           var(--secondary-light);
   --gold3:           var(--secondary);
   --gold-dim:        var(--accent-dim);
   --gold-primary:    var(--secondary);
-  --border-gold:     rgba(162, 142, 116, 0.25);
-  --fire-orange:     var(--secondary);
-  --shadow-glow:     var(--shadow-red);
-  --color-spicy:     #C4622D;
-  --color-spicy-dim: rgba(196,98,45,0.15);
+  --border-gold:     rgba(243,34,14,0.25);
+  --fire-orange:     var(--primary);
+  --shadow-glow:     0 0 40px rgba(243,34,14,0.20);
+  --color-spicy:     #F3220E;
+  --color-spicy-dim: rgba(243,34,14,0.15);
 
   /* ===== COULEURS — Backgrounds ===== */
 
-  --bg:              #FFFFFF;
-  --bg2:             #F7F5F1;
-  --bg3:             #EFEAE2;
-  --card:            rgba(24,33,36,0.03);
-  --card-hover:      rgba(24,33,36,0.06);
-  --glass:           rgba(255,255,255,0.78);
-  --glass-border:    rgba(175,145,107,0.18);
+  --bg:              #0A0A0A;
+  --bg2:             #121212;
+  --bg3:             #1A1A1A;
+  --card:            rgba(18,18,18,0.88);
+  --card-hover:      rgba(18,18,18,0.95);
+  --glass:           rgba(18,18,18,0.88);
+  --glass-border:    rgba(243,34,14,0.25);
+  --card-border:     rgba(243,34,14,0.25);
 
   /* ===== COULEURS — Text ===== */
 
-  --text:            #182124;
-  --text2:           #4A4136;
-  --text3:           #6D7375;
+  --text:            #FFF5F0;
+  --text2:           #C4B5A8;
+  --text3:           #8A7E78;
 
   /* ===== COULEURS — Status ===== */
 
-  --success:         #2F8B52;
-  --danger:          #C0392B;
-  --warning:         #A28E74;   /* identique à --secondary — alias sémantique */
+  --success:         #6AB14C;
+  --danger:          #F3220E;
+  --warning:         #6AB14C;
 
   /* ===== COULEURS — Borders & Shadows ===== */
 
-  --border:          rgba(162, 142, 116, 0.08);
-  --border-strong:   rgba(162, 142, 116, 0.14);
-  --shadow-sm:
-    0 4px 16px rgba(24,33,36,0.25);
-  --shadow-md:
-    0 8px 32px rgba(24,33,36,0.40);
-  --shadow-lg:
-    0 16px 48px rgba(24,33,36,0.50);
-  --shadow-red:      0 0 40px rgba(168, 106, 42, 0.18);
-  --shadow-gold:     0 0 40px rgba(162, 142, 116, 0.15);
-  --shadow-review-card: 0 8px 40px rgba(24,33,36,0.10), 0 1px 3px rgba(24,33,36,0.06);
-  --shadow-cart-panel: 8px 0 48px rgba(24,33,36,0.18);
-  --shadow-cart-panel-rtl: -8px 0 48px rgba(24,33,36,0.18);
+  --border:          rgba(243,34,14,0.10);
+  --border-strong:   rgba(243,34,14,0.25);
+  --shadow-sm:       0 4px 20px rgba(0,0,0,0.40);
+  --shadow-md:       0 8px 32px rgba(0,0,0,0.55);
+  --shadow-lg:       0 16px 48px rgba(0,0,0,0.65);
+  --shadow-red:      0 0 40px rgba(243,34,14,0.20);
+  --shadow-gold:     0 0 40px rgba(243,34,14,0.15);
+  --shadow-review-card: 0 8px 40px rgba(0,0,0,0.30), 0 1px 3px rgba(0,0,0,0.15);
+  --shadow-cart-panel: 8px 0 48px rgba(0,0,0,0.50);
+  --shadow-cart-panel-rtl: -8px 0 48px rgba(0,0,0,0.50);
 
   /* ===== COULEURS — Spéciaux ===== */
 
-  --gradient-primary:    linear-gradient(135deg, #FFFFFF, #AF916B, #A28E74);
-  --gradient-accent:     linear-gradient(135deg, #A28E74, #8B6A45, #EFEAE2);
-  --gradient-dark:       linear-gradient(180deg, #FFFFFF, #F7F5F1);
-  --accent-red:      #B11217;   /* Cramoisi vif pour hero/badge/admin-cta */
-  --unavailable:     #6D0B0F;   /* Rouge foncé pour badge indisponible */
-  --hero-bg:         #F7F5F1;   /* Fond hero légèrement plus chaud que --bg */
-  --hero-gradient-start: #FFFFFF;
-  --hero-gradient-end:   #F4EEE4;
-  --google-stars:    #FFB800;   /* Jaune officiel Google Avis */
-  --bg-primary:      var(--bg);
-  --text-primary:    var(--text);
-  --bg-card:         var(--card);
+  --gradient-primary:  linear-gradient(135deg, #F3220E, #FF3B24, #F3220E);
+  --gradient-accent:   linear-gradient(135deg, #6AB14C, #4A8E32, #1A1A1A);
+  --gradient-dark:     linear-gradient(180deg, #1A1A1A, #0A0A0A);
+  --accent-red:        #F3220E;
+  --unavailable:       #3A0000;
+  --hero-bg:           #0A0A0A;
+  --hero-gradient-start: #0A0A0A;
+  --hero-gradient-end:   #0A0A0A;
+  --google-stars:      #FFB800;
+  --bg-primary:        var(--bg);
+  --text-primary:      var(--text);
+  --bg-card:           var(--card);
 
   /* ===== COULEURS RGB ===== */
 
-  --primary-rgb:     175,145,107;
-  --accent-rgb:      139,106,69;
-  --secondary-rgb:   162,142,116;
-  --success-rgb:     47,139,82;
-  --danger-rgb:      192,57,43;
-  --muted-rgb:       128,128,128;   /* Gris neutre pour boutons annuler/fermer */
-  --accent-red-rgb:  177,18,23;
-  --unavailable-rgb: 109,11,15;
-  --white-rgb:       255,255,255;
-  --black-rgb:       24,33,36;
-  --hero-bg-rgb:     247,245,241;
-  --google-stars-rgb: 255,184,0;
+  --primary-rgb:       243,34,14;
+  --accent-rgb:        243,34,14;
+  --secondary-rgb:     106,177,76;
+  --success-rgb:       106,177,76;
+  --danger-rgb:        243,34,14;
+  --muted-rgb:         128,128,128;
+  --accent-red-rgb:    243,34,14;
+  --unavailable-rgb:   58,0,0;
+  --white-rgb:         10,10,10;
+  --black-rgb:         255,245,240;
+  --hero-bg-rgb:       10,10,10;
+  --google-stars-rgb:  255,184,0;
 
   /* ===== Z-INDEX ===== */
 
@@ -113,26 +111,26 @@
 
   --font-body:         'Inter', sans-serif;
   --font-heading:      'Playfair Display', serif;
-  --font-accent:      'Cormorant Garamond', serif;   /* Hero subtitle only */
+  --font-accent:       'Cormorant Garamond', serif;
   --font-arabic:       'Tajawal', 'Noto Naskh Arabic', sans-serif;
   --font-arabic-heading: 'Tajawal', 'Noto Naskh Arabic', serif;
   --font-arabic-full:    'Tajawal', 'Noto Naskh Arabic', 'Inter', sans-serif;
 
   /* ===== TYPOGRAPHIE — Font sizes ===== */
 
-  --text-2xs:   0.4375rem;  /* 7px — usage unique : .logo-sub */
-  --text-badge: 0.5625rem;  /* 9px  */
-  --text-micro: 0.625rem;   /* 10px */
-  --text-tiny:  0.6875rem;  /* 11px — admin dense */
-  --text-xs:    0.75rem;    /* 12px */
-  --text-tight: 0.8125rem;  /* 13px */
-  --text-sm:    0.875rem;   /* 14px */
-  --text-base:  1rem;       /* 16px */
-  --text-lg:    1.125rem;   /* 18px */
-  --text-xl:    1.25rem;    /* 20px */
-  --text-2xl:   1.5rem;     /* 24px */
-  --text-score: 1.75rem;    /* 28px — usage unique : .google-review-score */
-  --text-3xl:   2rem;       /* 32px */
+  --text-2xs:   0.4375rem;
+  --text-badge: 0.5625rem;
+  --text-micro: 0.625rem;
+  --text-tiny:  0.6875rem;
+  --text-xs:    0.75rem;
+  --text-tight: 0.8125rem;
+  --text-sm:    0.875rem;
+  --text-base:  1rem;
+  --text-lg:    1.125rem;
+  --text-xl:    1.25rem;
+  --text-2xl:   1.5rem;
+  --text-score: 1.75rem;
+  --text-3xl:   2rem;
 
   /* ===== TYPOGRAPHIE — Font weights ===== */
 
@@ -159,16 +157,16 @@
   --ls-wide:    0.06em;
   --ls-wider:   0.08em;
   --ls-widest:  0.1em;
-  --ls-mega:    0.12em;    /* noms arbitraires — voir doc */
-  --ls-ultra:   0.2em;     /* noms arbitraires — voir doc */
-  --ls-max:     0.3em;     /* noms arbitraires — voir doc */
-  --ls-extreme: 0.35em;    /* noms arbitraires — voir doc */
-  --ls-super:   0.4em;     /* noms arbitraires — voir doc */
+  --ls-mega:    0.12em;
+  --ls-ultra:   0.2em;
+  --ls-max:     0.3em;
+  --ls-extreme: 0.35em;
+  --ls-super:   0.4em;
 
   /* ===== ESPACEMENTS ===== */
 
   --space-xs:  4px;
-  --space-2xs: 6px;   /* 6px — attention : valeur > --space-xs (4px) malgré le nom */
+  --space-2xs: 6px;
   --space-sm:  8px;
   --space-md:  16px;
   --space-lg:  24px;
@@ -187,11 +185,11 @@
   /* ===== TRANSITIONS ===== */
 
   --transition-instant: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
-  --transition-fast:    background 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
-  --transition-normal:  background 0.4s ease, color 0.4s ease, transform 0.4s ease, opacity 0.4s ease, box-shadow 0.4s ease;
-  --transition-micro:   background 0.25s ease, color 0.25s ease;
-  --transition-smooth:  background 0.35s ease, color 0.35s ease, transform 0.35s ease, opacity 0.35s ease, box-shadow 0.35s ease;
-  --transition-panel:   transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1), background 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast:    background 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, opacity 0.25s ease, box-shadow 0.25s ease;
+  --transition-normal:  background 0.3s ease, color 0.3s ease, transform 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+  --transition-micro:   background 0.2s ease, color 0.2s ease;
+  --transition-smooth:  background 0.25s ease, color 0.25s ease, transform 0.25s ease, opacity 0.25s ease, box-shadow 0.25s ease;
+  --transition-panel:   transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1), background 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 @keyframes shimmer {
@@ -205,7 +203,7 @@
 }
 
 @keyframes scaleIn {
-  from { opacity: 0; transform: scale(0.9); }
+  from { opacity: 0; transform: scale(0.95); }
   to { opacity: 1; transform: scale(1); }
 }
 
@@ -216,5 +214,5 @@
 
 @keyframes cartBounce {
   0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.3); }
+  50% { transform: scale(1.15); }
 }

@@ -300,23 +300,21 @@
   inset: 0;
   z-index: var(--z-hero-layer);
   background:
-    /* Subtle gold gradient bottom → top */
+    radial-gradient(
+      ellipse 80% 60% at 50% 40%,
+      transparent 30%,
+      rgba(0, 0, 0, 0.65) 100%
+    ),
     linear-gradient(
       to top,
-      rgba(var(--primary-rgb), 0.15) 0%,
-      rgba(var(--primary-rgb), 0) 70%
+      rgba(0, 0, 0, 0.85) 0%,
+      rgba(0, 0, 0, 0.20) 50%,
+      transparent 100%
     ),
-    /* Premium red tint - subtle */
     linear-gradient(
-      to bottom right,
-      rgba(var(--accent-red-rgb), 0.06) 0%,
-      transparent 40%
-    ),
-    /* Softer vignette */
-    radial-gradient(
-      ellipse at center,
-      transparent 40%,
-      rgba(var(--black-rgb), 0.7) 100%
+      135deg,
+      rgba(243, 34, 14, 0.07) 0%,
+      transparent 50%
     );
 }
 
@@ -666,9 +664,9 @@
 }
 
 .dish-name {
-  font-family: 'Inter', sans-serif;
+  font-family: "Arial Black", "Impact", sans-serif;
   font-size: var(--text-xl);
-  font-weight: var(--fw-bold);
+  font-weight: 900;
   color: var(--text);
   margin-bottom: var(--space-xs);
   line-height: var(--lh-tight);
@@ -681,9 +679,9 @@
 }
 
 .dish-price {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 24px;
-  font-weight: var(--fw-semibold);
+  font-family: "Arial Black", "Impact", sans-serif;
+  font-size: var(--text-2xl);
+  font-weight: 900;
   color: var(--accent);
 }
 
@@ -1130,6 +1128,7 @@
   gap: var(--space-sm);
   color: var(--text3);
   padding: var(--space-2xl);
+  font-size: var(--text-sm);
 }
 
 .cart-item {
@@ -1985,8 +1984,8 @@
 body.admin-mode .bottom-nav { display: none; }
 body.admin-mode .page { padding-bottom: 0; }
 
-/* ---    Dahab Coffee Custom Modal (Confirm / Alert / Prompt) --- */
-.dahabcoffee-modal-overlay {
+/* ---    Konopizza Custom Modal (Confirm / Alert / Prompt) --- */
+.konopizza-modal-overlay {
   position: fixed;
   inset: 0;
   background: rgba(var(--black-rgb), 0.85);
@@ -1999,12 +1998,12 @@ body.admin-mode .page { padding-bottom: 0; }
   transition: opacity 0.3s ease;
 }
 
-.dahabcoffee-modal-overlay.open {
+.konopizza-modal-overlay.open {
   opacity: 1;
   pointer-events: all;
 }
 
-.dahabcoffee-modal {
+.konopizza-modal {
   background: var(--card);
   border: 1px solid rgba(var(--secondary-rgb),0.12);
   border-radius: var(--radius-lg);
@@ -2017,11 +2016,11 @@ body.admin-mode .page { padding-bottom: 0; }
   overflow: hidden;
 }
 
-.dahabcoffee-modal-overlay.open .dahabcoffee-modal {
+.konopizza-modal-overlay.open .konopizza-modal {
   transform: scale(1) translateY(0);
 }
 
-.dahabcoffee-modal-accent {
+.konopizza-modal-accent {
   position: absolute;
   top: 0;
   left: 0;
@@ -2031,7 +2030,7 @@ body.admin-mode .page { padding-bottom: 0; }
   opacity: 0.6;
 }
 
-.dahabcoffee-modal-icon {
+.konopizza-modal-icon {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2044,12 +2043,12 @@ body.admin-mode .page { padding-bottom: 0; }
   overflow: hidden;
 }
 
-.dahabcoffee-modal-icon svg {
+.konopizza-modal-icon svg {
   width: 24px;
   height: 24px;
 }
 
-.dahabcoffee-modal-title {
+.konopizza-modal-title {
   font-family: var(--font-heading);
   font-size: var(--text-xl);
   font-weight: var(--fw-semibold);
@@ -2058,7 +2057,7 @@ body.admin-mode .page { padding-bottom: 0; }
   margin-bottom: var(--space-sm);
 }
 
-.dahabcoffee-modal-message {
+.konopizza-modal-message {
   font-size: var(--text-sm);
   color: var(--text2);
   text-align: center;
@@ -2066,11 +2065,11 @@ body.admin-mode .page { padding-bottom: 0; }
   margin-bottom: var(--space-lg);
 }
 
-.dahabcoffee-modal-input {
+.konopizza-modal-input {
   margin-bottom: var(--space-lg);
 }
 
-.dahabcoffee-modal-field {
+.konopizza-modal-field {
   width: 100%;
   background: var(--bg2);
   border: 1px solid rgba(var(--secondary-rgb),0.12);
@@ -2084,18 +2083,18 @@ body.admin-mode .page { padding-bottom: 0; }
   box-sizing: border-box;
 }
 
-.dahabcoffee-modal-field:focus {
+.konopizza-modal-field:focus {
   border-color: var(--secondary);
   box-shadow: 0 0 0 3px rgba(var(--secondary-rgb),0.12);
 }
 
-.dahabcoffee-modal-actions {
+.konopizza-modal-actions {
   display: flex;
   gap: var(--space-sm);
   justify-content: center;
 }
 
-.dahabcoffee-modal-btn {
+.konopizza-modal-btn {
   padding: 10px 24px;
   border-radius: var(--radius-full);
   font-size: var(--text-xs);
@@ -2109,24 +2108,24 @@ body.admin-mode .page { padding-bottom: 0; }
   min-width: 100px;
 }
 
-.dahabcoffee-modal-btn-confirm {
+.konopizza-modal-btn-confirm {
   background: var(--gradient-primary);
   color: var(--white);
   font-weight: var(--fw-semibold);
 }
 
-.dahabcoffee-modal-btn-confirm:hover {
+.konopizza-modal-btn-confirm:hover {
   box-shadow: 0 4px 20px rgba(var(--secondary-rgb),0.3);
   transform: translateY(-1px);
 }
 
-.dahabcoffee-modal-btn-cancel {
+.konopizza-modal-btn-cancel {
   background: none;
   color: var(--text3);
   border: 1px solid rgba(var(--muted-rgb), 0.2);
 }
 
-.dahabcoffee-modal-btn-cancel:hover {
+.konopizza-modal-btn-cancel:hover {
   color: var(--text);
   border-color: rgba(var(--muted-rgb), 0.4);
   background: rgba(var(--muted-rgb), 0.06);

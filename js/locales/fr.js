@@ -69,7 +69,7 @@ export default {
     btnAdmin: 'Administration',
   },
   admin: {
-    title: 'Dahab Coffee',
+    title: 'KONOPIZZA',
     navItems: 'Plats',
     navCategories: 'Catégories',
     navConfig: 'Configuration',

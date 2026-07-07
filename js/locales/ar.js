@@ -69,7 +69,7 @@ export default {
     btnAdmin: 'الإدارة',
   },
   admin: {
-    title: 'مطعم سناك المدينة',
+    title: 'كونوبيتزا',
     navItems: 'الأطباق',
     navCategories: 'التصنيفات',
     navConfig: 'الإعدادات',

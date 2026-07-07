@@ -1,10 +1,10 @@
-# DESIGN SYSTEM — DahabCoffee
+# DESIGN SYSTEM — KONOPIZZA
 
 > Source unique de vérité. Toute valeur visuelle du projet
 > passe par css/variables.css.
 >
 > **v2.0 — 2026-06-27** : Migration du thème SOMBRE vers un thème CLAIR,
-> basé sur la palette officielle extraite du site vitrine dahabcoffee.ma
+> basé sur la palette officielle extraite du site vitrine konopizza.com
 > (fond blanc, texte anthracite, accents dorés).
 
 ---
@@ -88,7 +88,7 @@
 | `--z-toast` | `300` | `.toast` | Notifications temporaires |
 | `--z-overlay` | `500` | `.auth-overlay`, `.admin-modal-overlay` | Overlays modaux |
 | `--z-modal` | `600` | `.auth-modal`, `.admin-modal` | Modaux |
-| `--z-snack` | `999` | `.dahabcoffee-modal-overlay` | Modaux de confirmation (au-dessus de tout) |
+| `--z-snack` | `999` | `.konopizza-modal-overlay` | Modaux de confirmation (au-dessus de tout) |
 
 ---
 
@@ -118,7 +118,7 @@
 | `--text-sm` | `14px` | `0.875rem` | Corps secondaire, `cart-checkout`, `auth-sub` |
 | `--text-base` | `16px` | `1rem` | Texte de base |
 | `--text-lg` | `18px` | `1.125rem` | `.dish-name`, `.contact-info h3` |
-| `--text-xl` | `20px` | `1.25rem` | `.cart-title`, `.auth-title`, `.dahabcoffee-modal-title` |
+| `--text-xl` | `20px` | `1.25rem` | `.cart-title`, `.auth-title`, `.konopizza-modal-title` |
 | `--text-2xl` | `24px` | `1.5rem` | `.dish-price`, `.auth-title` |
 | `--text-score` | `28px` | `1.75rem` | `.google-review-score` uniquement |
 | `--text-3xl` | `32px` | `2rem` | `.cart-total-amount`, `.section-title` |
@@ -141,7 +141,7 @@
 | `--lh-snug` | `1.2` | `.google-review-score` |
 | `--lh-normal` | `1.25` | `.hero-title` |
 | `--lh-relaxed` | `1.5` | Texte courant |
-| `--lh-loose` | `1.6` | `.dahabcoffee-modal-message`, `.contact-info` |
+| `--lh-loose` | `1.6` | `.konopizza-modal-message`, `.contact-info` |
 | `--lh-looser` | `1.7` | `.hero-tagline` |
 
 ### Letter spacings
@@ -259,5 +259,5 @@
 | 2026-06-24 | Espacements & radius | ~35 | 2 |
 | 2026-06-24 | Transitions | 26 | 3 |
 | 2026-06-24 | White, noir, hero-bg — tokenisation finale | ~47 | 11 |
-| 2026-06-27 | **Migration thème sombre → thème clair** (palette dahabcoffee.ma) | 13 couleurs brand/bg/text + 6 RGB + 4 spéciales + 2 statuts + 3 shadows | 0 (valeurs remplacées in-place) |
+| 2026-06-27 | **Migration thème sombre → thème clair** (palette konopizza.com) | 13 couleurs brand/bg/text + 6 RGB + 4 spéciales + 2 statuts + 3 shadows | 0 (valeurs remplacées in-place) |
 | **Total** | | **~393** | **68** |

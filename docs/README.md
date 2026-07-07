@@ -1,4 +1,4 @@
-﻿# DAHAB COFFEE — Menu Digital
+﻿# KONOPIZZA — Menu Digital
 
 ## Architecture
 

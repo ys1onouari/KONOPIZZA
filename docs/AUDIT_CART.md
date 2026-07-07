@@ -1,4 +1,4 @@
-# AUDIT CART — DAHAB COFFEE
+# AUDIT CART — KONOPIZZA
 
 Date : 2026-06-27
 Fichiers audités : `js/menu.js`, `js/navigation.js`, `js/main.js`, `js/i18n.js`, `index.html`

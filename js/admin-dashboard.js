@@ -516,7 +516,7 @@ async function exportXLSX() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `dahabcoffee_plats_${new Date().toISOString().slice(0, 10)}.xlsx`;
+    a.download = `konopizza_plats_${new Date().toISOString().slice(0, 10)}.xlsx`;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
@@ -603,7 +603,7 @@ async function exportCatsXLSX() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `dahabcoffee_categories_${new Date().toISOString().slice(0, 10)}.xlsx`;
+    a.download = `konopizza_categories_${new Date().toISOString().slice(0, 10)}.xlsx`;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);

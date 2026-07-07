@@ -6,7 +6,7 @@ Les champs de configuration (nom du restaurant, sous-titre, noms de plats, descr
 sont stockés en base de données sous format JSON multilingue :
 
 ```json
-{"fr":"RESTAURANT DAHAB COFFEE","en":"RESTAURANT DAHAB COFFEE","es":"RESTAURANT DAHAB COFFEE","ar":"مطعم داهب"}
+{"fr":"RESTAURANT KONOPIZZA","en":"RESTAURANT KONOPIZZA","es":"RESTAURANT KONOPIZZA","ar":"مطعم كونوبيتزا"}
 ```
 
 Au lieu d'afficher uniquement la valeur correspondant à la langue active,

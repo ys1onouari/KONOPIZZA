@@ -8,31 +8,31 @@ const SVG = {
 
 function _showModal({ icon, title, message, input, confirmText, cancelText, showCancel }) {
   return new Promise(resolve => {
-    const existing = document.querySelector('.dahabcoffee-modal-overlay');
+    const existing = document.querySelector('.konopizza-modal-overlay');
     if (existing) existing.remove();
 
     const overlay = document.createElement('div');
-    overlay.className = 'dahabcoffee-modal-overlay';
+    overlay.className = 'konopizza-modal-overlay';
     overlay.innerHTML = `
-      <div class="dahabcoffee-modal">
-        <div class="dahabcoffee-modal-accent"></div>
-        <div class="dahabcoffee-modal-icon">${icon}</div>
-        <div class="dahabcoffee-modal-title">${title}</div>
-        <div class="dahabcoffee-modal-message">${message}</div>
-        ${input !== undefined ? `<div class="dahabcoffee-modal-input"><input type="text" id="dahabcoffeeModalInput" value="${input}" class="dahabcoffee-modal-field"/></div>` : ''}
-        <div class="dahabcoffee-modal-actions">
-          ${showCancel ? `<button class="dahabcoffee-modal-btn dahabcoffee-modal-btn-cancel">${cancelText}</button>` : ''}
-          <button class="dahabcoffee-modal-btn dahabcoffee-modal-btn-confirm">${confirmText}</button>
+      <div class="konopizza-modal">
+        <div class="konopizza-modal-accent"></div>
+        <div class="konopizza-modal-icon">${icon}</div>
+        <div class="konopizza-modal-title">${title}</div>
+        <div class="konopizza-modal-message">${message}</div>
+        ${input !== undefined ? `<div class="konopizza-modal-input"><input type="text" id="konopizzaModalInput" value="${input}" class="konopizza-modal-field"/></div>` : ''}
+        <div class="konopizza-modal-actions">
+          ${showCancel ? `<button class="konopizza-modal-btn konopizza-modal-btn-cancel">${cancelText}</button>` : ''}
+          <button class="konopizza-modal-btn konopizza-modal-btn-confirm">${confirmText}</button>
         </div>
       </div>`;
 
     document.body.appendChild(overlay);
     requestAnimationFrame(() => overlay.classList.add('open'));
 
-    const modal = overlay.querySelector('.dahabcoffee-modal');
-    const confirmBtn = modal.querySelector('.dahabcoffee-modal-btn-confirm');
-    const cancelBtn = modal.querySelector('.dahabcoffee-modal-btn-cancel');
-    const inputEl = modal.querySelector('#dahabcoffeeModalInput');
+    const modal = overlay.querySelector('.konopizza-modal');
+    const confirmBtn = modal.querySelector('.konopizza-modal-btn-confirm');
+    const cancelBtn = modal.querySelector('.konopizza-modal-btn-cancel');
+    const inputEl = modal.querySelector('#konopizzaModalInput');
 
     if (inputEl) setTimeout(() => inputEl.focus(), 200);
 
