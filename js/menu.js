@@ -272,12 +272,16 @@ function dishCard(dish) {
     ? `<div class="dish-badges-inline">${badges.join('')}</div>`
     : '';
 
+  const desc = localized(dish.description);
+  const descBlock = desc ? `<div class="dish-description">${desc}</div>` : '';
+
   return `
   <div class="dish-card${noImageClass}" data-id="${dish.id}">
     ${imgBlock}
     ${badgesBlock}
     <div class="dish-body">
       <div class="dish-name">${localized(dish.name)}</div>
+      ${descBlock}
       <div class="dish-price-line">
         <span class="dish-price">${t('dish.price', { price: dish.price })}</span>
       </div>
